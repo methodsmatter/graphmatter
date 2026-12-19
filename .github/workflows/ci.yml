@@ -1,0 +1,24 @@
+name: ci
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    # This job claims no operating system: it builds, checks the formatting
+    # and packs, and runs no test. The job that runs the tests is added by
+    # the first change that has tests, on the operating systems the
+    # maintainer claims then.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-dotnet@v6.1.0
+        with:
+          global-json-file: global.json
+      - run: dotnet build Graphmatter.slnx
+      - run: dotnet format Graphmatter.slnx --verify-no-changes
+      - run: dotnet pack Graphmatter.slnx

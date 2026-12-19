@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+    <Version>0.1.0</Version>
+    <Description>Algorithmic graph theory for .NET, hypergraphs included.</Description>
+  </PropertyGroup>
+
+</Project>

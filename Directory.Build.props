@@ -1,0 +1,16 @@
+<Project>
+
+  <PropertyGroup>
+    <!-- Exactly the target frameworks the packed projects claim. -->
+    <TargetFrameworks>net10.0</TargetFrameworks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <!-- Every project generates its documentation file: the build reports an
+         unused using directive (IDE0005) only for a project that does. -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+</Project>

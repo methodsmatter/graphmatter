@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Graphmatter/Graphmatter.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Graphmatter.UnitTests/Graphmatter.UnitTests.csproj" />
+  </Folder>
+</Solution>

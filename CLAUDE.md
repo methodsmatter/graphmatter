@@ -11,10 +11,19 @@ for speed.
 
 ## Status
 
-No code yet: the repository holds only these conventions and the empty
-OpenSpec skeleton under `openspec/`. There is no solution file, so no
-build or test command exists until the first change scaffolds one under
-the layout in `.claude/rules/core/architecture.md`.
+The solution is scaffolded and holds no library code yet.
+`Graphmatter.slnx` references `src/Graphmatter` and
+`test/Graphmatter.UnitTests`, both without a source file, and the OpenSpec
+skeleton under `openspec/` is empty. From the repository root:
+
+    dotnet build
+    dotnet test
+    dotnet format --verify-no-changes
+    dotnet pack
+
+`dotnet test` exits with code `8`, "Zero tests ran", until the first
+feature adds a test. That is the scaffold's expected state and not a
+defect to work around: no option that tolerates an empty run is set.
 
 ## Shared conventions
 

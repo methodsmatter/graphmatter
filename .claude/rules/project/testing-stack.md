@@ -1,7 +1,8 @@
 # Testing stack
 
 - Test projects use xUnit v3 (the `xunit.v3` package) as their test
-  framework.
+  framework. It runs on Microsoft Testing Platform, which `global.json`
+  selects as the runner for `dotnet test`.
 - Property-based tests use CsCheck. Every unit-test project references it
   from the change that creates the project, so writing a property test never
   needs a package added.
