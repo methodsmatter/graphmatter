@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "library-author@lgamorim-plugins": true
+  },
+  "extraKnownMarketplaces": {
+    "lgamorim-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "lgamorim/claude-plugins"
+      }
+    }
+  }
+}
