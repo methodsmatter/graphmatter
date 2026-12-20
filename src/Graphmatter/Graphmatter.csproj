@@ -4,6 +4,21 @@
     <IsPackable>true</IsPackable>
     <Version>0.1.0</Version>
     <Description>Algorithmic graph theory for .NET, hypergraphs included.</Description>
+    <Authors>Luís Amorim</Authors>
+    <Company>Methods Matter</Company>
+    <Copyright>Copyright © 2026 Luís Amorim</Copyright>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/methodsmatter/graphmatter</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/methodsmatter/graphmatter</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>graph;graph-theory;hypergraph;algorithms</PackageTags>
   </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The package's own readme, written for its consumers. The README.md
+         at the repository root is for contributors and is not packed. -->
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
 
 </Project>
