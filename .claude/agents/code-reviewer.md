@@ -45,5 +45,6 @@ giving the commit the previous review named and the accepted findings:
    (`git diff <reviewed-sha>..<branch>`) plus the fix round's handoff
    summary. Do not reopen content outside the range.
 2. Report, for each accepted finding, whether it is resolved, then any finding
-   the changed lines raise under step 3 above, and name the commit you
-   reviewed (the tip). Step 4 stands unchanged.
+   the changed lines raise, judged as step 2 above says and reported as
+   step 3 above says, and name the commit you reviewed (the tip). Step 4
+   stands unchanged.
