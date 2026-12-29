@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: draft for the maintainer's approval, 2026-12-26.
+Status: approved by the maintainer, 2026-12-29.
 
 This document proposes the path from the empty scaffold to Graphmatter
 1.0, and gives an overview of what could follow. It rests on the
